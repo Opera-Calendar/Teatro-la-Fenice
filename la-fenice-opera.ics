@@ -7,76 +7,9 @@ X-WR-CALNAME:Teatro La Fenice – Opera
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
 SUMMARY:Concerto diretto da Alevtina Ioffe – La Fenice
-DTSTART;TZID=Europe/Rome:20261204T200000
-DTEND;TZID=Europe/Rome:20261204T230000
-DTSTAMP:20261205T141949Z
-UID:34876ecf0bb7d94eeac10ddb@laf-enice-opera
-DESCRIPTION:Produzione: Concerto diretto da Alevtina Ioffe\nDirezione: Ale
- vtina Ioffe\nCast e alternanze per data: consultare la locandina ufficiale
-  al link.\nDurata stimata: 3 ore (durata non verificata sul sito).\nFonte:
-  https://www.teatrolafenice.it/event/alevtinaiofferachmaninovtchaikovsky/
-LOCATION:Teatro La Fenice\, Venezia\, Italia
-URL:https://www.teatrolafenice.it/event/alevtinaiofferachmaninovtchaikovsk
- y/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Concerto diretto da Alevtina Ioffe – 3 Monate vorher
-TRIGGER:-P90D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Concerto diretto da Alevtina Ioffe – 1 Monat vorher
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Concerto diretto da Alevtina Ioffe – 1 Woche vorher
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Concerto diretto da Alevtina Ioffe – 1 Tag vorher
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Concerto diretto da Alevtina Ioffe – La Fenice
-DTSTART;TZID=Europe/Rome:20261205T170000
-DTEND;TZID=Europe/Rome:20261205T200000
-DTSTAMP:20261205T141949Z
-UID:9d7f8fbb6781d9d1b4ab319d@laf-enice-opera
-DESCRIPTION:Produzione: Concerto diretto da Alevtina Ioffe\nDirezione: Ale
- vtina Ioffe\nCast e alternanze per data: consultare la locandina ufficiale
-  al link.\nDurata stimata: 3 ore (durata non verificata sul sito).\nFonte:
-  https://www.teatrolafenice.it/event/alevtinaioffeunder35/
-LOCATION:Teatro La Fenice\, Venezia\, Italia
-URL:https://www.teatrolafenice.it/event/alevtinaioffeunder35/
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Concerto diretto da Alevtina Ioffe – 3 Monate vorher
-TRIGGER:-P90D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Concerto diretto da Alevtina Ioffe – 1 Monat vorher
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Concerto diretto da Alevtina Ioffe – 1 Woche vorher
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Concerto diretto da Alevtina Ioffe – 1 Tag vorher
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Concerto diretto da Alevtina Ioffe – La Fenice
 DTSTART;TZID=Europe/Rome:20261206T170000
 DTEND;TZID=Europe/Rome:20261206T200000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:60860e3b0e2f343be37a1f2f@laf-enice-opera
 DESCRIPTION:Produzione: Concerto diretto da Alevtina Ioffe\nDirezione: Ale
  vtina Ioffe\nCast e alternanze per data: consultare la locandina ufficiale
@@ -110,7 +43,7 @@ BEGIN:VEVENT
 SUMMARY:Les Étoiles – La Fenice
 DTSTART;TZID=Europe/Rome:20261212T190000
 DTEND;TZID=Europe/Rome:20261212T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:6005053ebb7dc898c01b65b7@laf-enice-opera
 DESCRIPTION:Produzione: Les Étoiles\nDirezione: Paolo Paroni\nCast e alte
  rnanze per data: consultare la locandina ufficiale al link.\nDurata stimat
@@ -143,7 +76,7 @@ BEGIN:VEVENT
 SUMMARY:Les Étoiles – La Fenice
 DTSTART;TZID=Europe/Rome:20261213T153000
 DTEND;TZID=Europe/Rome:20261213T183000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:586dd0650d5d89972deb9a85@laf-enice-opera
 DESCRIPTION:Produzione: Les Étoiles\nDirezione: Paolo Paroni\nCast e alte
  rnanze per data: consultare la locandina ufficiale al link.\nDurata stimat
@@ -176,7 +109,7 @@ BEGIN:VEVENT
 SUMMARY:Concerto diretto da Stanislav Kochanovsky – La Fenice
 DTSTART;TZID=Europe/Rome:20261217T200000
 DTEND;TZID=Europe/Rome:20261217T230000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:750596863e055a30d364d32f@laf-enice-opera
 DESCRIPTION:Produzione: Concerto diretto da Stanislav Kochanovsky\nDirezio
  ne: Stanislav Kochanovsky\nCast e alternanze per data: consultare la locan
@@ -211,7 +144,7 @@ BEGIN:VEVENT
 SUMMARY:Concerto diretto da Stanislav Kochanovsky – La Fenice
 DTSTART;TZID=Europe/Rome:20261218T200000
 DTEND;TZID=Europe/Rome:20261218T230000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:cbe7771c00c241869e83e879@laf-enice-opera
 DESCRIPTION:Produzione: Concerto diretto da Stanislav Kochanovsky\nDirezio
  ne: Stanislav Kochanovsky\nCast e alternanze per data: consultare la locan
@@ -246,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:Concerto di Capodanno 2027 – La Fenice
 DTSTART;TZID=Europe/Rome:20261229T200000
 DTEND;TZID=Europe/Rome:20261229T230000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:7070cc048eca0e3c55b77f05@laf-enice-opera
 DESCRIPTION:Produzione: Concerto di Capodanno 2027\nDirezione: Gianandrea 
  Noseda\nCast e alternanze per data: consultare la locandina ufficiale al l
@@ -279,7 +212,7 @@ BEGIN:VEVENT
 SUMMARY:Concerto di Capodanno 2027 – La Fenice
 DTSTART;TZID=Europe/Rome:20261230T170000
 DTEND;TZID=Europe/Rome:20261230T200000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:447b1aa0f217fde3cea34ebf@laf-enice-opera
 DESCRIPTION:Produzione: Concerto di Capodanno 2027\nDirezione: Gianandrea 
  Noseda\nCast e alternanze per data: consultare la locandina ufficiale al l
@@ -312,7 +245,7 @@ BEGIN:VEVENT
 SUMMARY:Concerto di Capodanno 2027 – La Fenice
 DTSTART;TZID=Europe/Rome:20261231T160000
 DTEND;TZID=Europe/Rome:20261231T190000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:d189c4c8a210f9312152bc1a@laf-enice-opera
 DESCRIPTION:Produzione: Concerto di Capodanno 2027\nDirezione: Gianandrea 
  Noseda\nCast e alternanze per data: consultare la locandina ufficiale al l
@@ -345,7 +278,7 @@ BEGIN:VEVENT
 SUMMARY:Concerto di Capodanno 2027 – La Fenice
 DTSTART;TZID=Europe/Rome:20270101T111500
 DTEND;TZID=Europe/Rome:20270101T141500
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:8f1e81862112208b11829e7a@laf-enice-opera
 DESCRIPTION:Produzione: Concerto di Capodanno 2027\nDirezione: Gianandrea 
  Noseda\nCast e alternanze per data: consultare la locandina ufficiale al l
@@ -378,7 +311,7 @@ BEGIN:VEVENT
 SUMMARY:Madama Butterfly – La Fenice
 DTSTART;TZID=Europe/Rome:20270130T190000
 DTEND;TZID=Europe/Rome:20270130T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:e5cd95f94c0295f616bae35c@laf-enice-opera
 DESCRIPTION:Produzione: Madama Butterfly\nDirezione: Daniele Callegari\nCa
  st e alternanze per data: consultare la locandina ufficiale al link.\nDura
@@ -411,7 +344,7 @@ BEGIN:VEVENT
 SUMMARY:Madama Butterfly – La Fenice
 DTSTART;TZID=Europe/Rome:20270131T153000
 DTEND;TZID=Europe/Rome:20270131T183000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:b1bc9ce0914686a9e61654d2@laf-enice-opera
 DESCRIPTION:Produzione: Madama Butterfly\nDirezione: Daniele Callegari\nCa
  st e alternanze per data: consultare la locandina ufficiale al link.\nDura
@@ -444,7 +377,7 @@ BEGIN:VEVENT
 SUMMARY:Madama Butterfly – La Fenice
 DTSTART;TZID=Europe/Rome:20270202T190000
 DTEND;TZID=Europe/Rome:20270202T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:296bd960417899c1348233d8@laf-enice-opera
 DESCRIPTION:Produzione: Madama Butterfly\nDirezione: Daniele Callegari\nCa
  st e alternanze per data: consultare la locandina ufficiale al link.\nDura
@@ -477,7 +410,7 @@ BEGIN:VEVENT
 SUMMARY:Madama Butterfly – La Fenice
 DTSTART;TZID=Europe/Rome:20270203T190000
 DTEND;TZID=Europe/Rome:20270203T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:628b32fd16ff690320b62500@laf-enice-opera
 DESCRIPTION:Produzione: Madama Butterfly\nDirezione: Daniele Callegari\nCa
  st e alternanze per data: consultare la locandina ufficiale al link.\nDura
@@ -510,7 +443,7 @@ BEGIN:VEVENT
 SUMMARY:Madama Butterfly – La Fenice
 DTSTART;TZID=Europe/Rome:20270204T190000
 DTEND;TZID=Europe/Rome:20270204T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:6de2a1b8ca9083dfed7ba254@laf-enice-opera
 DESCRIPTION:Produzione: Madama Butterfly\nDirezione: Daniele Callegari\nCa
  st e alternanze per data: consultare la locandina ufficiale al link.\nDura
@@ -543,7 +476,7 @@ BEGIN:VEVENT
 SUMMARY:Madama Butterfly – La Fenice
 DTSTART;TZID=Europe/Rome:20270205T190000
 DTEND;TZID=Europe/Rome:20270205T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:bc9827a3fb9abf460d165cd1@laf-enice-opera
 DESCRIPTION:Produzione: Madama Butterfly\nDirezione: Daniele Callegari\nCa
  st e alternanze per data: consultare la locandina ufficiale al link.\nDura
@@ -576,7 +509,7 @@ BEGIN:VEVENT
 SUMMARY:Madama Butterfly – La Fenice
 DTSTART;TZID=Europe/Rome:20270206T153000
 DTEND;TZID=Europe/Rome:20270206T183000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:75bc5bf0772f13f8406c2514@laf-enice-opera
 DESCRIPTION:Produzione: Madama Butterfly\nDirezione: Daniele Callegari\nCa
  st e alternanze per data: consultare la locandina ufficiale al link.\nDura
@@ -609,7 +542,7 @@ BEGIN:VEVENT
 SUMMARY:Madama Butterfly & Carnival Cocktail – La Fenice
 DTSTART;TZID=Europe/Rome:20270207T170000
 DTEND;TZID=Europe/Rome:20270207T200000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:3c5daaf3b35175bd7781b18c@laf-enice-opera
 DESCRIPTION:Produzione: Madama Butterfly & Carnival Cocktail\nDirezione: D
  aniele Callegari\nCast e alternanze per data: consultare la locandina uffi
@@ -644,7 +577,7 @@ BEGIN:VEVENT
 SUMMARY:Madama Butterfly – La Fenice
 DTSTART;TZID=Europe/Rome:20270207T170000
 DTEND;TZID=Europe/Rome:20270207T200000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:db6cf2ecc9fc8964822f65ed@laf-enice-opera
 DESCRIPTION:Produzione: Madama Butterfly\nDirezione: Daniele Callegari\nCa
  st e alternanze per data: consultare la locandina ufficiale al link.\nDura
@@ -677,7 +610,7 @@ BEGIN:VEVENT
 SUMMARY:Madama Butterfly – La Fenice
 DTSTART;TZID=Europe/Rome:20270209T190000
 DTEND;TZID=Europe/Rome:20270209T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:f536422ffb692dd02ef1c46e@laf-enice-opera
 DESCRIPTION:Produzione: Madama Butterfly\nDirezione: Daniele Callegari\nCa
  st e alternanze per data: consultare la locandina ufficiale al link.\nDura
@@ -710,7 +643,7 @@ BEGIN:VEVENT
 SUMMARY:Jenůfa – La Fenice
 DTSTART;TZID=Europe/Rome:20270312T190000
 DTEND;TZID=Europe/Rome:20270312T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:2ac692815455c99ab7ea6458@laf-enice-opera
 DESCRIPTION:Produzione: Jenůfa\nDirezione: Andriy Yurkevych\nCast e alter
  nanze per data: consultare la locandina ufficiale al link.\nDurata stimata
@@ -743,7 +676,7 @@ BEGIN:VEVENT
 SUMMARY:Jenůfa – La Fenice
 DTSTART;TZID=Europe/Rome:20270314T153000
 DTEND;TZID=Europe/Rome:20270314T183000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:e2ba14e8e83ac591e71b2cb6@laf-enice-opera
 DESCRIPTION:Produzione: Jenůfa\nDirezione: Andriy Yurkevych\nCast e alter
  nanze per data: consultare la locandina ufficiale al link.\nDurata stimata
@@ -776,7 +709,7 @@ BEGIN:VEVENT
 SUMMARY:Jenůfa – La Fenice
 DTSTART;TZID=Europe/Rome:20270316T190000
 DTEND;TZID=Europe/Rome:20270316T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:11f8609e43ac885fd70fa2bd@laf-enice-opera
 DESCRIPTION:Produzione: Jenůfa\nDirezione: Andriy Yurkevych\nCast e alter
  nanze per data: consultare la locandina ufficiale al link.\nDurata stimata
@@ -809,7 +742,7 @@ BEGIN:VEVENT
 SUMMARY:Jenůfa – La Fenice
 DTSTART;TZID=Europe/Rome:20270318T190000
 DTEND;TZID=Europe/Rome:20270318T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:e8275a5233919eb3718b2430@laf-enice-opera
 DESCRIPTION:Produzione: Jenůfa\nDirezione: Andriy Yurkevych\nCast e alter
  nanze per data: consultare la locandina ufficiale al link.\nDurata stimata
@@ -842,7 +775,7 @@ BEGIN:VEVENT
 SUMMARY:Jenůfa – La Fenice
 DTSTART;TZID=Europe/Rome:20270320T153000
 DTEND;TZID=Europe/Rome:20270320T183000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:d614ac6be28c55a2888ed647@laf-enice-opera
 DESCRIPTION:Produzione: Jenůfa\nDirezione: Andriy Yurkevych\nCast e alter
  nanze per data: consultare la locandina ufficiale al link.\nDurata stimata
@@ -875,7 +808,7 @@ BEGIN:VEVENT
 SUMMARY:Carmen – La Fenice
 DTSTART;TZID=Europe/Rome:20270423T190000
 DTEND;TZID=Europe/Rome:20270423T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:653c58dcd2d7203d00674458@laf-enice-opera
 DESCRIPTION:Produzione: Carmen\nDirezione: John Axelrod\nCast e alternanze
   per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 o
@@ -908,7 +841,7 @@ BEGIN:VEVENT
 SUMMARY:Carmen – La Fenice
 DTSTART;TZID=Europe/Rome:20270424T190000
 DTEND;TZID=Europe/Rome:20270424T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:b9b80c4221e8f30b32654d10@laf-enice-opera
 DESCRIPTION:Produzione: Carmen\nDirezione: John Axelrod\nCast e alternanze
   per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 o
@@ -941,7 +874,7 @@ BEGIN:VEVENT
 SUMMARY:Carmen – La Fenice
 DTSTART;TZID=Europe/Rome:20270427T190000
 DTEND;TZID=Europe/Rome:20270427T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:439227027719d9a9deb56d53@laf-enice-opera
 DESCRIPTION:Produzione: Carmen\nDirezione: John Axelrod\nCast e alternanze
   per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 o
@@ -974,7 +907,7 @@ BEGIN:VEVENT
 SUMMARY:Carmen – La Fenice
 DTSTART;TZID=Europe/Rome:20270428T190000
 DTEND;TZID=Europe/Rome:20270428T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:fa3c1354caf6a1b890559efd@laf-enice-opera
 DESCRIPTION:Produzione: Carmen\nDirezione: John Axelrod\nCast e alternanze
   per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 o
@@ -1007,7 +940,7 @@ BEGIN:VEVENT
 SUMMARY:Carmen – La Fenice
 DTSTART;TZID=Europe/Rome:20270429T190000
 DTEND;TZID=Europe/Rome:20270429T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:f64aa1dd7a7479b8b40f6b45@laf-enice-opera
 DESCRIPTION:Produzione: Carmen\nDirezione: John Axelrod\nCast e alternanze
   per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 o
@@ -1040,7 +973,7 @@ BEGIN:VEVENT
 SUMMARY:Carmen – La Fenice
 DTSTART;TZID=Europe/Rome:20270430T190000
 DTEND;TZID=Europe/Rome:20270430T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:c6bdac37dd1074896fadb9df@laf-enice-opera
 DESCRIPTION:Produzione: Carmen\nDirezione: John Axelrod\nCast e alternanze
   per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 o
@@ -1073,7 +1006,7 @@ BEGIN:VEVENT
 SUMMARY:Carmen – La Fenice
 DTSTART;TZID=Europe/Rome:20270502T153000
 DTEND;TZID=Europe/Rome:20270502T183000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:d7d928de5e0a2c69e973140d@laf-enice-opera
 DESCRIPTION:Produzione: Carmen\nDirezione: John Axelrod\nCast e alternanze
   per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 o
@@ -1106,7 +1039,7 @@ BEGIN:VEVENT
 SUMMARY:Carmen – La Fenice
 DTSTART;TZID=Europe/Rome:20270504T190000
 DTEND;TZID=Europe/Rome:20270504T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:7d2136605edbbf0ce7a0377c@laf-enice-opera
 DESCRIPTION:Produzione: Carmen\nDirezione: John Axelrod\nCast e alternanze
   per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 o
@@ -1139,7 +1072,7 @@ BEGIN:VEVENT
 SUMMARY:Il Barbiere di Siviglia – La Fenice
 DTSTART;TZID=Europe/Rome:20270525T190000
 DTEND;TZID=Europe/Rome:20270525T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:bf3db4bb254637ee16c1f2f9@laf-enice-opera
 DESCRIPTION:Produzione: Il Barbiere di Siviglia\nDirezione: Salvatore Perc
  acciolo\nCast e alternanze per data: consultare la locandina ufficiale al 
@@ -1172,7 +1105,7 @@ BEGIN:VEVENT
 SUMMARY:Il Barbiere di Siviglia – La Fenice
 DTSTART;TZID=Europe/Rome:20270526T190000
 DTEND;TZID=Europe/Rome:20270526T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:b86a89e02aebbcb9b887974b@laf-enice-opera
 DESCRIPTION:Produzione: Il Barbiere di Siviglia\nDirezione: Salvatore Perc
  acciolo\nCast e alternanze per data: consultare la locandina ufficiale al 
@@ -1205,7 +1138,7 @@ BEGIN:VEVENT
 SUMMARY:Il Barbiere di Siviglia – La Fenice
 DTSTART;TZID=Europe/Rome:20270527T190000
 DTEND;TZID=Europe/Rome:20270527T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:5889fd2d666f14fb96352cba@laf-enice-opera
 DESCRIPTION:Produzione: Il Barbiere di Siviglia\nDirezione: Salvatore Perc
  acciolo\nCast e alternanze per data: consultare la locandina ufficiale al 
@@ -1238,7 +1171,7 @@ BEGIN:VEVENT
 SUMMARY:Il Barbiere di Siviglia – La Fenice
 DTSTART;TZID=Europe/Rome:20270528T190000
 DTEND;TZID=Europe/Rome:20270528T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:9efc55d6cd6655fe02ee7597@laf-enice-opera
 DESCRIPTION:Produzione: Il Barbiere di Siviglia\nDirezione: Salvatore Perc
  acciolo\nCast e alternanze per data: consultare la locandina ufficiale al 
@@ -1271,7 +1204,7 @@ BEGIN:VEVENT
 SUMMARY:Il Barbiere di Siviglia – La Fenice
 DTSTART;TZID=Europe/Rome:20270529T190000
 DTEND;TZID=Europe/Rome:20270529T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:49fd7ba7368736cd58520aec@laf-enice-opera
 DESCRIPTION:Produzione: Il Barbiere di Siviglia\nDirezione: Salvatore Perc
  acciolo\nCast e alternanze per data: consultare la locandina ufficiale al 
@@ -1304,7 +1237,7 @@ BEGIN:VEVENT
 SUMMARY:Il Barbiere di Siviglia – La Fenice
 DTSTART;TZID=Europe/Rome:20270530T170000
 DTEND;TZID=Europe/Rome:20270530T200000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:dbb6140ce5da64fc9b71dd4e@laf-enice-opera
 DESCRIPTION:Produzione: Il Barbiere di Siviglia\nDirezione: Salvatore Perc
  acciolo\nCast e alternanze per data: consultare la locandina ufficiale al 
@@ -1337,7 +1270,7 @@ BEGIN:VEVENT
 SUMMARY:Il Barbiere di Siviglia – La Fenice
 DTSTART;TZID=Europe/Rome:20270601T190000
 DTEND;TZID=Europe/Rome:20270601T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:7ff73b39ec9d0615dd093c7b@laf-enice-opera
 DESCRIPTION:Produzione: Il Barbiere di Siviglia\nDirezione: Salvatore Perc
  acciolo\nCast e alternanze per data: consultare la locandina ufficiale al 
@@ -1370,7 +1303,7 @@ BEGIN:VEVENT
 SUMMARY:Norma – La Fenice
 DTSTART;TZID=Europe/Rome:20270924T190000
 DTEND;TZID=Europe/Rome:20270924T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:0efb9d54087c2ab9463d4f2a@laf-enice-opera
 DESCRIPTION:Produzione: Norma\nDirezione: Ramón Tebar\nCast e alternanze 
  per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 or
@@ -1403,7 +1336,7 @@ BEGIN:VEVENT
 SUMMARY:Norma – La Fenice
 DTSTART;TZID=Europe/Rome:20270925T190000
 DTEND;TZID=Europe/Rome:20270925T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:e36fc83f5e90c54a8b122d41@laf-enice-opera
 DESCRIPTION:Produzione: Norma\nDirezione: Ramón Tebar\nCast e alternanze 
  per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 or
@@ -1436,7 +1369,7 @@ BEGIN:VEVENT
 SUMMARY:Norma – La Fenice
 DTSTART;TZID=Europe/Rome:20270926T153000
 DTEND;TZID=Europe/Rome:20270926T183000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:bc0103fcb7df0f80747bec82@laf-enice-opera
 DESCRIPTION:Produzione: Norma\nDirezione: Ramón Tebar\nCast e alternanze 
  per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 or
@@ -1469,7 +1402,7 @@ BEGIN:VEVENT
 SUMMARY:Norma – La Fenice
 DTSTART;TZID=Europe/Rome:20270928T190000
 DTEND;TZID=Europe/Rome:20270928T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:4f873d404414323cf028a08e@laf-enice-opera
 DESCRIPTION:Produzione: Norma\nDirezione: Ramón Tebar\nCast e alternanze 
  per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 or
@@ -1502,7 +1435,7 @@ BEGIN:VEVENT
 SUMMARY:Norma – La Fenice
 DTSTART;TZID=Europe/Rome:20270929T190000
 DTEND;TZID=Europe/Rome:20270929T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:c372dac7b94d23ae77be6a96@laf-enice-opera
 DESCRIPTION:Produzione: Norma\nDirezione: Ramón Tebar\nCast e alternanze 
  per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 or
@@ -1535,7 +1468,7 @@ BEGIN:VEVENT
 SUMMARY:Norma – La Fenice
 DTSTART;TZID=Europe/Rome:20270930T190000
 DTEND;TZID=Europe/Rome:20270930T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:f528a6e88c0853d330b63d6e@laf-enice-opera
 DESCRIPTION:Produzione: Norma\nDirezione: Ramón Tebar\nCast e alternanze 
  per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 or
@@ -1568,7 +1501,7 @@ BEGIN:VEVENT
 SUMMARY:Norma – La Fenice
 DTSTART;TZID=Europe/Rome:20271001T190000
 DTEND;TZID=Europe/Rome:20271001T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:116f37f63efdf6b731b5c7ba@laf-enice-opera
 DESCRIPTION:Produzione: Norma\nDirezione: Ramón Tebar\nCast e alternanze 
  per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 or
@@ -1601,7 +1534,7 @@ BEGIN:VEVENT
 SUMMARY:Norma – La Fenice
 DTSTART;TZID=Europe/Rome:20271002T153000
 DTEND;TZID=Europe/Rome:20271002T183000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:22cac7551e50cad1515c73a4@laf-enice-opera
 DESCRIPTION:Produzione: Norma\nDirezione: Ramón Tebar\nCast e alternanze 
  per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 or
@@ -1634,7 +1567,7 @@ BEGIN:VEVENT
 SUMMARY:Norma – La Fenice
 DTSTART;TZID=Europe/Rome:20271003T153000
 DTEND;TZID=Europe/Rome:20271003T183000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:3d2f4b63e8759c384b9a8b2b@laf-enice-opera
 DESCRIPTION:Produzione: Norma\nDirezione: Ramón Tebar\nCast e alternanze 
  per data: consultare la locandina ufficiale al link.\nDurata stimata: 3 or
@@ -1667,7 +1600,7 @@ BEGIN:VEVENT
 SUMMARY:Adriana Lecouvreur – La Fenice
 DTSTART;TZID=Europe/Rome:20271022T190000
 DTEND;TZID=Europe/Rome:20271022T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:20c230a169709eb7fb29fda1@laf-enice-opera
 DESCRIPTION:Produzione: Adriana Lecouvreur\nDirezione: Riccardo Frizza\nCa
  st e alternanze per data: consultare la locandina ufficiale al link.\nDura
@@ -1700,7 +1633,7 @@ BEGIN:VEVENT
 SUMMARY:Adriana Lecouvreur – La Fenice
 DTSTART;TZID=Europe/Rome:20271024T153000
 DTEND;TZID=Europe/Rome:20271024T183000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:b1ec510c35f73023fcddb411@laf-enice-opera
 DESCRIPTION:Produzione: Adriana Lecouvreur\nDirezione: Riccardo Frizza\nCa
  st e alternanze per data: consultare la locandina ufficiale al link.\nDura
@@ -1733,7 +1666,7 @@ BEGIN:VEVENT
 SUMMARY:Adriana Lecouvreur – La Fenice
 DTSTART;TZID=Europe/Rome:20271026T190000
 DTEND;TZID=Europe/Rome:20271026T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:6c907fecafde86bfb2574a9d@laf-enice-opera
 DESCRIPTION:Produzione: Adriana Lecouvreur\nDirezione: Riccardo Frizza\nCa
  st e alternanze per data: consultare la locandina ufficiale al link.\nDura
@@ -1766,7 +1699,7 @@ BEGIN:VEVENT
 SUMMARY:Adriana Lecouvreur – La Fenice
 DTSTART;TZID=Europe/Rome:20271028T190000
 DTEND;TZID=Europe/Rome:20271028T220000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:862d816dcded0e1c0626fbea@laf-enice-opera
 DESCRIPTION:Produzione: Adriana Lecouvreur\nDirezione: Riccardo Frizza\nCa
  st e alternanze per data: consultare la locandina ufficiale al link.\nDura
@@ -1799,7 +1732,7 @@ BEGIN:VEVENT
 SUMMARY:Adriana Lecouvreur – La Fenice
 DTSTART;TZID=Europe/Rome:20271030T153000
 DTEND;TZID=Europe/Rome:20271030T183000
-DTSTAMP:20261205T141949Z
+DTSTAMP:20261206T142349Z
 UID:8bb036ad989bd1a2eac0624b@laf-enice-opera
 DESCRIPTION:Produzione: Adriana Lecouvreur\nDirezione: Riccardo Frizza\nCa
  st e alternanze per data: consultare la locandina ufficiale al link.\nDura
